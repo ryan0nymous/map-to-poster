@@ -1,0 +1,18 @@
+{
+  "name": "Iron Meridian",
+  "description": "Institutional reference atlas with cool authority",
+  "bg": "#F2F3F0",
+  "text": "#2E2E2E",
+  "gradient_color": "#F2F3F0",
+  "water": "#2F4F4A",
+  "parks": "#AEBFB4",
+  "road_motorway": "#4B4F4D",
+  "road_primary": "#5F6461",
+  "road_secondary": "#7A807C",
+  "road_tertiary": "#9FA6A1",
+  "road_residential": "#C7CDC9",
+  "road_default": "#7A807C",
+  "linewidth_multiplier": 1.2,
+  "railway": "#7A807C",
+  "airport": "#D1D6D7"
+}

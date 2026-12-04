@@ -1,0 +1,18 @@
+{
+  "name": "Old World Clay",
+  "description": "Historic European warmth with muted rose stone",
+  "bg": "#F4EFE8",
+  "text": "#2E2E2E",
+  "gradient_color": "#F4EFE8",
+  "water": "#E6C2B5",
+  "parks": "#EAD2C7",
+  "road_motorway": "#3F3F3F",
+  "road_primary": "#5A4A44",
+  "road_secondary": "#7A655E",
+  "road_tertiary": "#9B857E",
+  "road_residential": "#C2ABA3",
+  "road_default": "#7A655E",
+  "linewidth_multiplier": 1.2,
+  "railway": "#7A655E",
+  "airport": "#D1D6D7"
+}

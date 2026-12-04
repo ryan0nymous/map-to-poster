@@ -1,0 +1,18 @@
+{
+  "name": "Harbor Slate",
+  "description": "Cool industrial coastline with restrained contrast",
+  "bg": "#F5F2EC",
+  "text": "#2E2E2E",
+  "gradient_color": "#F5F2EC",
+  "water": "#CFE3E3",
+  "parks": "#E2ECEB",
+  "road_motorway": "#4F5254",
+  "road_primary": "#676B6E",
+  "road_secondary": "#7B7F82",
+  "road_tertiary": "#9AA0A4",
+  "road_residential": "#B8BEC2",
+  "road_default": "#7B7F82",
+  "linewidth_multiplier": 1.2,
+  "railway": "#7B7F82",
+  "airport": "#D1D6D7"
+}

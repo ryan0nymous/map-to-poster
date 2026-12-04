@@ -1,0 +1,18 @@
+{
+  "name": "Coastal Survey",
+  "description": "Architectural taupe with soft neutral balance",
+  "bg": "#F4F2EC",
+  "text": "#2E2E2E",
+  "gradient_color": "#F4F2EC",
+  "water": "#DCD4BF",
+  "parks": "#E6E2D3",
+  "road_motorway": "#8E8E8B",
+  "road_primary": "#A1A19D",
+  "road_secondary": "#B7B7B3",
+  "road_tertiary": "#D0D0CB",
+  "road_residential": "#E7E7E1",
+  "road_default": "#B7B7B3",
+  "linewidth_multiplier": 1.2,
+  "railway": "#B7B7B3",
+  "airport": "#D1D6D7"
+}

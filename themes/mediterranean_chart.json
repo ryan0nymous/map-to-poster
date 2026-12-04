@@ -1,0 +1,18 @@
+{
+  "name": "Mediterranean Chart",
+  "description": "Sun-bleached coastal atlas tones",
+  "bg": "#F3EFE7",
+  "text": "#2E2E2E",
+  "gradient_color": "#F3EFE7",
+  "water": "#6F8C9B",
+  "parks": "#C9D4CC",
+  "road_motorway": "#6A6A68",
+  "road_primary": "#7C7C78",
+  "road_secondary": "#9A9A95",
+  "road_tertiary": "#BDBDB7",
+  "road_residential": "#D8D7CF",
+  "road_default": "#9A9A95",
+  "linewidth_multiplier": 1.2,
+  "railway": "#9A9A95",
+  "airport": "#D1D6D7"
+}

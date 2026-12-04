@@ -1,0 +1,18 @@
+{
+  "name": "Glacier Blush",
+  "description": "Soft pastel city with cold water contrast",
+  "bg": "#F4EFE8",
+  "text": "#2E2E2E",
+  "gradient_color": "#F4EFE8",
+  "water": "#CFE0DF",
+  "parks": "#E0ECE8",
+  "road_motorway": "#5F5B58",
+  "road_primary": "#7A746F",
+  "road_secondary": "#9C968F",
+  "road_tertiary": "#C0BBB4",
+  "road_residential": "#DEDAD3",
+  "road_default": "#9C968F",
+  "linewidth_multiplier": 1.2,
+  "railway": "#9C968F",
+  "airport": "#D1D6D7"
+}

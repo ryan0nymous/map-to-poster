@@ -1,0 +1,18 @@
+{
+  "name": "Fog Rose",
+  "description": "Soft coastal pink with urban restraint",
+  "bg": "#F5F3EE",
+  "text": "#2E2E2E",
+  "gradient_color": "#F5F3EE",
+  "water": "#F1DDE0",
+  "parks": "#E8E2E3",
+  "road_motorway": "#6E7174",
+  "road_primary": "#85898C",
+  "road_secondary": "#9FA3A6",
+  "road_tertiary": "#BEC1C3",
+  "road_residential": "#DEE0E1",
+  "road_default": "#9FA3A6",
+  "linewidth_multiplier": 1.2,
+  "railway": "#9FA3A6",
+  "airport": "#D1D6D7"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Riverstone Moss",
+  "description": "Grounded industrial greens with northern calm",
+  "bg": "#ECEDEC",
+  "text": "#2E2E2E",
+  "gradient_color": "#ECEDEC",
+  "water": "#6E8481",
+  "parks": "#AEB9B4",
+  "road_motorway": "#5A5E60",
+  "road_primary": "#6F7476",
+  "road_secondary": "#8A8F91",
+  "road_tertiary": "#AEB4B6",
+  "road_residential": "#D1D6D7",
+  "road_default": "#8A8F91",
+  "linewidth_multiplier": 1.2,
+  "railway": "#8A8F91",
+  "airport": "#D1D6D7"
+}

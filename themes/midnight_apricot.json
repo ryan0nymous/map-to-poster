@@ -1,0 +1,18 @@
+{
+  "name": "Midnight Apricot",
+  "description": "Bold contrast with warm ground and deep night city",
+  "bg": "#F5F2EC",
+  "text": "#2E2E2E",
+  "gradient_color": "#F5F2EC",
+  "water": "#F4D8BF",
+  "parks": "#E9CBB2",
+  "road_motorway": "#1F2F3A",
+  "road_primary": "#324A5C",
+  "road_secondary": "#506E86",
+  "road_tertiary": "#7C8790",
+  "road_residential": "#AAB5BC",
+  "road_default": "#506E86",
+  "linewidth_multiplier": 1.2,
+  "railway": "#506E86",
+  "airport": "#D1D6D7"
+}

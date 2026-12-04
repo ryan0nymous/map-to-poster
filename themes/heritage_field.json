@@ -1,0 +1,18 @@
+{
+  "name": "Heritage Field",
+  "description": "Archival green with natural history character",
+  "bg": "#F3EFE7",
+  "text": "#2E2E2E",
+  "gradient_color": "#F3EFE7",
+  "water": "#AEBFB2",
+  "parks": "#C7D1C8",
+  "road_motorway": "#5E5E55",
+  "road_primary": "#74766C",
+  "road_secondary": "#8C8F7A",
+  "road_tertiary": "#B0B3A0",
+  "road_residential": "#D8DACB",
+  "road_default": "#8C8F7A",
+  "linewidth_multiplier": 1.2,
+  "railway": "#8C8F7A",
+  "airport": "#D1D6D7"
+}

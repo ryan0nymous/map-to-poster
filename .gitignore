@@ -1,0 +1,20 @@
+# Never commit
+.claude/
+CLAUDE.md
+.env*
+node_modules/
+dist/
+build/
+__pycache__/
+.pytest_cache/
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+
+# OpenStreetMap downloads and generated posters
+cache/
+*.pkl
+jobs.json
+posters/
+data/fictional/los_santos/

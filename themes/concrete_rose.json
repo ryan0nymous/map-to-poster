@@ -1,0 +1,18 @@
+{
+  "name": "Concrete Rose",
+  "description": "Editorial metropolitan contrast with soft rose tone",
+  "bg": "#F5F3EE",
+  "text": "#2E2E2E",
+  "gradient_color": "#F5F3EE",
+  "water": "#F1D9DC",
+  "parks": "#E8CACC",
+  "road_motorway": "#4B4B4B",
+  "road_primary": "#636363",
+  "road_secondary": "#8E8E8E",
+  "road_tertiary": "#B2B2B2",
+  "road_residential": "#D6D6D6",
+  "road_default": "#8E8E8E",
+  "linewidth_multiplier": 1.2,
+  "railway": "#8E8E8E",
+  "airport": "#D1D6D7"
+}

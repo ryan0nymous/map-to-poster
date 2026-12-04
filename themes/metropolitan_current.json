@@ -1,0 +1,18 @@
+{
+  "name": "Metropolitan Current",
+  "description": "Confident contemporary city blue with clean contrast",
+  "bg": "#F3F5F6",
+  "text": "#2E2E2E",
+  "gradient_color": "#F3F5F6",
+  "water": "#8FB3CF",
+  "parks": "#C9DAE6",
+  "road_motorway": "#2E6FA7",
+  "road_primary": "#3E7FB8",
+  "road_secondary": "#5A96C9",
+  "road_tertiary": "#86B4DB",
+  "road_residential": "#B6D3EA",
+  "road_default": "#5A96C9",
+  "linewidth_multiplier": 1.2,
+  "railway": "#5A96C9",
+  "airport": "#D1D6D7"
+}

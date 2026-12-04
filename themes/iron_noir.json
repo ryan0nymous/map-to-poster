@@ -1,0 +1,18 @@
+{
+  "name": "Iron Noir",
+  "description": "Infrastructure-forward noir with strong tonal hierarchy",
+  "bg": "#F4F3EE",
+  "text": "#1A1A1A",
+  "gradient_color": "#F4F3EE",
+  "water": "#E6E3DD",
+  "parks": "#D2CEC6",
+  "road_motorway": "#1F1F1F",
+  "road_primary": "#343434",
+  "road_secondary": "#4A4A4A",
+  "road_tertiary": "#6A6A6A",
+  "road_residential": "#9A9A9A",
+  "road_default": "#4A4A4A",
+  "linewidth_multiplier": 1.2,
+  "railway": "#4A4A4A",
+  "airport": "#D1D6D7"
+}

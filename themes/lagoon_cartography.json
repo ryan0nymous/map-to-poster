@@ -1,0 +1,18 @@
+{
+  "name": "Lagoon Cartography",
+  "description": "Nautical blue with sandy coastal land",
+  "bg": "#F3EFE7",
+  "text": "#2E2E2E",
+  "gradient_color": "#F3EFE7",
+  "water": "#6F8E9A",
+  "parks": "#D3D8D2",
+  "road_motorway": "#6F6B66",
+  "road_primary": "#8A857F",
+  "road_secondary": "#AAA59F",
+  "road_tertiary": "#C9C5BE",
+  "road_residential": "#E2DED6",
+  "road_default": "#AAA59F",
+  "linewidth_multiplier": 1.2,
+  "railway": "#AAA59F",
+  "airport": "#D1D6D7"
+}

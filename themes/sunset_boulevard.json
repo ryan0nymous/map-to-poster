@@ -1,0 +1,20 @@
+{
+    "name": "Sunset Boulevard",
+    "description": "Warm sunset gradient with coral, amber, and deep teal water. California dreaming.",
+    "bg": "#FFF8F0",
+    "text": "#2D2A26",
+    "gradient_color": "#FFF8F0",
+    "water": "#1D7A8C",
+    "parks": "#7CB342",
+    "road_motorway": "#E64A19",
+    "road_primary": "#FF7043",
+    "road_secondary": "#FFB74D",
+    "road_tertiary": "#FFE082",
+    "road_residential": "#D7CCC8",
+    "road_default": "#D7CCC8",
+    "railway": "#5D4037",
+    "airport": "#EFEBE9",
+    "linewidth_multiplier": 1.2,
+    "fade_size_bottom": 0.12,
+    "fade_size_top": 0.08
+}

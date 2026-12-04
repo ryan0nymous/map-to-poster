@@ -1,0 +1,23 @@
+{
+  "name": "Neon Cyberpunk",
+  "description": "Dark background with electric pink/cyan - bold night city vibes",
+  "bg": "#0D0D1A",
+  "text": "#CCFF00",
+  "gradient_color": "#0D0D1A",
+  "water": "#0A0A15",
+  "parks": "#151525",
+  "road_motorway": "#FF00FF",
+  "road_primary": "#00FFFF",
+  "road_secondary": "#00C8C8",
+  "road_tertiary": "#0098A0",
+  "road_residential": "#006870",
+  "road_default": "#0098A0",
+  "linewidth_multiplier": 1.2,
+  "railway": "#0098A0",
+  "airport": "#D1D6D7",
+  "font_size_main": 75,
+  "font_size_sub": 28,
+  "font_size_coords": 18,
+  "fade_size_bottom": 0.06,
+  "fade_size_top": 0.05
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Vibrant Prism",
+  "description": "High-energy colors on a clean white background. Modern, bright, and bold.",
+  "bg": "#FFFFFF",
+  "text": "#1A1A1A",
+  "gradient_color": "#FFFFFF",
+  "water": "#00B4D8",
+  "parks": "#90BE6D",
+  "road_motorway": "#F94144",
+  "road_primary": "#F8961E",
+  "road_secondary": "#F9C74F",
+  "road_tertiary": "#43AA8B",
+  "road_residential": "#BDBDBD",
+  "road_default": "#BDBDBD",
+  "railway": "#577590",
+  "airport": "#DEE2E6",
+  "linewidth_multiplier": 1.2,
+  "fade_size_bottom": 0.06,
+  "fade_size_top": 0.05,
+  "font_size_main": 75,
+  "font_size_sub": 28,
+  "font_size_coords": 18
+}

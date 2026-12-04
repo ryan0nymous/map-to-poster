@@ -1,0 +1,18 @@
+{
+  "name": "Rainline Atlas",
+  "description": "Modern overcast city with technical clarity",
+  "bg": "#F2F3F2",
+  "text": "#2E2E2E",
+  "gradient_color": "#F2F3F2",
+  "water": "#8FA1AD",
+  "parks": "#C7D1D6",
+  "road_motorway": "#6F757A",
+  "road_primary": "#82888D",
+  "road_secondary": "#9AA0A4",
+  "road_tertiary": "#B7BDC1",
+  "road_residential": "#D7DBDE",
+  "road_default": "#9AA0A4",
+  "linewidth_multiplier": 1.2,
+  "railway": "#9AA0A4",
+  "airport": "#D1D6D7"
+}

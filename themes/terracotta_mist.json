@@ -1,0 +1,18 @@
+{
+  "name": "Terracotta Mist",
+  "description": "Sun-faded Mediterranean warmth with gentle contrast",
+  "bg": "#F5EFE9",
+  "text": "#2E2E2E",
+  "gradient_color": "#F5EFE9",
+  "water": "#D9A1A0",
+  "parks": "#E3BCB9",
+  "road_motorway": "#7A5A56",
+  "road_primary": "#946F6A",
+  "road_secondary": "#B46E6E",
+  "road_tertiary": "#CFA2A1",
+  "road_residential": "#E6C9C7",
+  "road_default": "#B46E6E",
+  "linewidth_multiplier": 1.2,
+  "railway": "#B46E6E",
+  "airport": "#D1D6D7"
+}

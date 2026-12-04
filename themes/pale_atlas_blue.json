@@ -1,0 +1,18 @@
+{
+  "name": "Pale Atlas Blue",
+  "description": "Airy northern cartography with architectural calm",
+  "bg": "#F6F4EF",
+  "text": "#2E2E2E",
+  "gradient_color": "#F6F4EF",
+  "water": "#D7E1EA",
+  "parks": "#E6EDF2",
+  "road_motorway": "#6F7A85",
+  "road_primary": "#8795A3",
+  "road_secondary": "#9FB2C6",
+  "road_tertiary": "#BCCBDD",
+  "road_residential": "#D7E2EE",
+  "road_default": "#9FB2C6",
+  "linewidth_multiplier": 1.2,
+  "railway": "#9FB2C6",
+  "airport": "#D1D6D7"
+}

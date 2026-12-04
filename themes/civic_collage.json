@@ -1,0 +1,18 @@
+{
+  "name": "Civic Collage",
+  "description": "Graphic layered cartography with experimental accents",
+  "bg": "#E8DDC8",
+  "text": "#2E2E2E",
+  "gradient_color": "#E8DDC8",
+  "water": "#6FAFB3",
+  "parks": "#8DAA6A",
+  "road_motorway": "#3E3E3E",
+  "road_primary": "#5A5A5A",
+  "road_secondary": "#7A7A7A",
+  "road_tertiary": "#A0A0A0",
+  "road_residential": "#C6C6C6",
+  "road_default": "#7A7A7A",
+  "linewidth_multiplier": 1.2,
+  "railway": "#7A7A7A",
+  "airport": "#D1D6D7"
+}

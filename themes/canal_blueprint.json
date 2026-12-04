@@ -1,0 +1,18 @@
+{
+    "name": "Canal Blueprint",
+    "description": "Luminous aquatic network on a mechanical navy base. Optimized for dense canal systems.",
+    "bg": "#0D1B2A",
+    "text": "#FFD60A",
+    "gradient_color": "#0D1B2A",
+    "water": "#00B4D8",
+    "parks": "#1B4332",
+    "road_motorway": "#FFFFFF",
+    "road_primary": "#E0E1DD",
+    "road_secondary": "#A1A1A1",
+    "road_tertiary": "#778DA9",
+    "road_residential": "#415A77",
+    "road_default": "#778DA9",
+    "railway": "#E0E1DD",
+    "airport": "#1B263B",
+    "linewidth_multiplier": 1.4
+}

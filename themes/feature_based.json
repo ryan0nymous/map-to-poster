@@ -1,0 +1,18 @@
+{
+    "name": "Feature-Based (Classic)",
+    "description": "The classic map aesthetic with bold road hierarchy and high-contrast grayscale.",
+    "bg": "#FFFFFF",
+    "text": "#000000",
+    "gradient_color": "#FFFFFF",
+    "water": "#C0C0C0",
+    "parks": "#E8ECE9",
+    "road_motorway": "#000000",
+    "road_primary": "#1A1A1A",
+    "road_secondary": "#333333",
+    "road_tertiary": "#666666",
+    "road_residential": "#999999",
+    "road_default": "#666666",
+    "railway": "#777777",
+    "airport": "#DDE0E2",
+    "linewidth_multiplier": 1.2
+}

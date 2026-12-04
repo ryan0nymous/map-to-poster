@@ -1,0 +1,23 @@
+{
+  "name": "Harbor Night",
+  "description": "Nocturnal harbor palette with upscale drama",
+  "bg": "#F3EFE7",
+  "text": "#FFFFFF",
+  "gradient_color": "#F3EFE7",
+  "water": "#0F2236",
+  "parks": "#4A372C",
+  "road_motorway": "#2C2C2C",
+  "road_primary": "#3E3E3E",
+  "road_secondary": "#585858",
+  "road_tertiary": "#7A7A7A",
+  "road_residential": "#A0A0A0",
+  "road_default": "#585858",
+  "linewidth_multiplier": 1.2,
+  "railway": "#585858",
+  "airport": "#D1D6D7",
+  "font_size_main": 75,
+  "font_size_sub": 28,
+  "font_size_coords": 18,
+  "fade_size_bottom": 0.06,
+  "fade_size_top": 0.05
+}

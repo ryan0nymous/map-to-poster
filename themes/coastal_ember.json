@@ -1,0 +1,18 @@
+{
+  "name": "Coastal Ember",
+  "description": "Urban heat against deep coastal water",
+  "bg": "#F4F1EC",
+  "text": "#2E2E2E",
+  "gradient_color": "#F4F1EC",
+  "water": "#3E6F86",
+  "parks": "#E7C1AE",
+  "road_motorway": "#4A4A4A",
+  "road_primary": "#6A5A54",
+  "road_secondary": "#8A6A60",
+  "road_tertiary": "#B48A7A",
+  "road_residential": "#E0C1B5",
+  "road_default": "#8A6A60",
+  "linewidth_multiplier": 1.2,
+  "railway": "#8A6A60",
+  "airport": "#D1D6D7"
+}

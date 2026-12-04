@@ -1,0 +1,18 @@
+{
+  "name": "C\u00f4te Profonde",
+  "description": "Southern coastal depth with restrained maritime contrast",
+  "bg": "#F4F2ED",
+  "text": "#2E2E2E",
+  "gradient_color": "#F4F2ED",
+  "water": "#2F6E7F",
+  "parks": "#C8D6D2",
+  "road_motorway": "#4F5354",
+  "road_primary": "#64696A",
+  "road_secondary": "#7E8486",
+  "road_tertiary": "#A0A6A8",
+  "road_residential": "#C2C7C8",
+  "road_default": "#7E8486",
+  "linewidth_multiplier": 1.2,
+  "railway": "#7E8486",
+  "airport": "#D1D6D7"
+}

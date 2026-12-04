@@ -1,0 +1,18 @@
+{
+  "name": "Golden Survey",
+  "description": "Archival gold atlas with authoritative contrast",
+  "bg": "#F2EEDF",
+  "text": "#2E2E2E",
+  "gradient_color": "#F2EEDF",
+  "water": "#D8BE6A",
+  "parks": "#E3D494",
+  "road_motorway": "#55585A",
+  "road_primary": "#6B6E70",
+  "road_secondary": "#8C8F91",
+  "road_tertiary": "#B0B2B3",
+  "road_residential": "#D0D1D1",
+  "road_default": "#8C8F91",
+  "linewidth_multiplier": 1.2,
+  "railway": "#8C8F91",
+  "airport": "#D1D6D7"
+}

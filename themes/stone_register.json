@@ -1,0 +1,18 @@
+{
+  "name": "Stone Register",
+  "description": "Balanced archival neutral reference palette",
+  "bg": "#F6F4EF",
+  "text": "#2E2E2E",
+  "gradient_color": "#F6F4EF",
+  "water": "#EFEDE7",
+  "parks": "#E4E2DB",
+  "road_motorway": "#7A7A78",
+  "road_primary": "#8F8F8C",
+  "road_secondary": "#B8B8B4",
+  "road_tertiary": "#D0D0CB",
+  "road_residential": "#E7E7E1",
+  "road_default": "#B8B8B4",
+  "linewidth_multiplier": 1.2,
+  "railway": "#B8B8B4",
+  "airport": "#D1D6D7"
+}

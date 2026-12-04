@@ -1,0 +1,18 @@
+{
+  "name": "Midnight Ledger",
+  "description": "Formal high-contrast navy and cream classic",
+  "bg": "#F5F3EE",
+  "text": "#2E2E2E",
+  "gradient_color": "#F5F3EE",
+  "water": "#1E2A33",
+  "parks": "#DAD4C8",
+  "road_motorway": "#2E2E2E",
+  "road_primary": "#4A4F54",
+  "road_secondary": "#6A737A",
+  "road_tertiary": "#8F98A0",
+  "road_residential": "#C1C7CC",
+  "road_default": "#6A737A",
+  "linewidth_multiplier": 1.2,
+  "railway": "#6A737A",
+  "airport": "#D1D6D7"
+}

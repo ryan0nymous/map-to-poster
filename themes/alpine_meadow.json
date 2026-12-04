@@ -1,0 +1,21 @@
+{
+    "name": "Alpine Meadow",
+    "description": "Fresh mountain vibes with evergreen, sky blue water, and golden trails.",
+    "bg": "#F5F7F4",
+    "text": "#2E3830",
+    "gradient_color": "#F5F7F4",
+    "water": "#4DA8DA",
+    "parks": "#5FAD56",
+    "road_motorway": "#E85D04",
+    "road_primary": "#F48C06",
+    "road_secondary": "#FFBA08",
+    "road_tertiary": "#9D8189",
+    "road_residential": "#C9CBA3",
+    "road_default": "#C9CBA3",
+    "railway": "#6B705C",
+    "airport": "#E9ECEF",
+    "linewidth_multiplier": 1.3,
+    "fade_size_bottom": 0.12,
+    "fade_size_top": 0.08,
+    "contour": "#A8B5A0"
+}
